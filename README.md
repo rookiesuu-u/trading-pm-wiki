@@ -1,0 +1,22 @@
+# 交易產品經理 Wiki
+
+給交易產品經理用的筆記：交易所機制怎麼運作、API 怎麼查、實驗跑出什麼結果。
+
+每一篇都附官方來源和查證日期。交易所的規則會改，所以引用前先看查證日期，太舊就重查。
+
+## 目錄
+
+### 價格機制
+- [標記價格、最新價格、指數價格](prices/mark-last-index-price.md)：Binance、Bitget、Hyperliquid、WEEX 對照，含美股永續休市規則
+
+### Funding
+- [Funding 機制](funding/funding-mechanics.md)：誰付誰、結算頻率、美股永續休市怎麼算
+- [各交易所 funding API](funding/exchange-funding-apis.md)：端點、欄位正負號、單位、踩過的坑
+
+### 實驗紀錄
+- [2026-11 VOOI 套利交易台模擬跑](experiments/2026-11-vooi-paper-run.md)：照 VOOI 預估做 3 天，實際淨收益中位數 −$4.70
+
+### 其他
+- [名詞表](glossary.md)
+- [寫作規則](CONTRIBUTING.md)
+- 模板：[主題頁](templates/topic.md)、[實驗紀錄](templates/experiment.md)
