@@ -14,6 +14,7 @@
 
 ### Funding
 - [Funding 機制](funding/funding-mechanics.md)：誰付誰、結算頻率、美股永續休市怎麼算
+- [Funding 費率公式](funding/funding-rate-formulas.md)：Binance、Bitget、Hyperliquid、WEEX 的溢價指數、利率、上下限對照
 - [各交易所 funding API](funding/exchange-funding-apis.md)：端點、欄位正負號、單位、踩過的坑
 
 ### 實驗紀錄

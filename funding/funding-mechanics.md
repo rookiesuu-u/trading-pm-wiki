@@ -39,5 +39,5 @@
 - VOOI 模擬跑：14 筆的實際 funding 平均 $2.76，只有進場時預估平均 $8.15 的 34%，14 筆全部低於預估（見 [實驗紀錄](../experiments/2026-11-vooi-paper-run.md)）。
 
 ## 還沒查的
-- 各家 funding 費率公式（premium index、利率項、上下限）的官方定義，還沒整理成對照表。
+- 各家 funding 費率公式已整理在 [Funding 費率公式](funding-rate-formulas.md)。
 - WEEX、Bitget 的結算頻率實測。

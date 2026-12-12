@@ -9,6 +9,8 @@
 | EMA（指數移動平均） | 越新的數字權重越大的平均，用來濾掉短暫插針 | [EMA](concepts/ema.md) |
 | 基差（basis） | 合約價格 − 指數價格 | [價格](prices/mark-last-index-price.md) |
 | Funding | 永續合約多空雙方定期互付的費用，正＝多付空 | [Funding](funding/funding-mechanics.md) |
+| 溢價指數（premium index） | 用衝擊買賣價和指數比，合約比現貨貴多少；funding 的主要輸入 | [Funding 公式](funding/funding-rate-formulas.md) |
+| 衝擊買價／賣價（impact bid/ask） | 用固定金額市價成交的平均價，要吃掉一段深度 | [Funding 公式](funding/funding-rate-formulas.md) |
 | HIP-3 | Hyperliquid 上由第三方部署的永續市場，oracle 和標記價格由部署者推送 | [價格](prices/mark-last-index-price.md) |
 | 深度衝擊（depth impact） | 用某個名目下單時，成交均價偏離最佳價的比例 | [VOOI 實驗](experiments/2026-11-vooi-paper-run.md) |
 | 淨年化 | 扣掉手續費、滑價、價格損益後，以占用資金為分母換算的年化 | [VOOI 實驗](experiments/2026-11-vooi-paper-run.md) |
