@@ -50,5 +50,18 @@
 - 最佳報價：`/v1/bbo/{market}`
 - 費率：加密基準 0.01%/8h、美股類 SOFR+0.5%；taker 美股類 2.25 bps、加密 4.5 bps
 
+## GMX v2（Arbitrum）
+- 當下：`GET https://arbitrum-api.gmxinfra.io/markets/info`。`fundingRateLong/Short`、`borrowingRateLong/Short`、`netRateLong/Short` 是年化、精度 1e30，**正值＝付錢**；`netRate = funding + borrowing`。
+- 歷史：squid GraphQL `https://gmx.squids.live/gmx-synthetics-arbitrum:prod/api/graphql`
+  - `fundingRateSnapshots(where:{marketAddress_eq:...})`：每小時一筆，`fundingFactorPerSecondLong/Short` 精度 1e30，**正值＝收錢**（跟上面相反）
+  - `borrowingRateSnapshots(where:{address_eq:...})`：取 `entityType` 為 Market 的那筆
+  - `positionChanges(where:{market_eq:...})`：開平倉紀錄，可以推多空未平倉量
+- funding 由多空未平倉量比例決定，一邊沒倉位時費率會失真，見 [MON 對帳](../experiments/2026-12-gmx-grvt-mon-check.md)。
+
+## GRVT
+- 歷史：`POST https://market-data.grvt.io/full/v1/funding`，body `{"instrument":"MON_USDT_Perp","limit":1000}`
+  - `funding_rate` 單位是**每個結算週期的 %**（MON 是每 4 小時，看 `funding_interval_hours`）
+  - `funding_time` 是**奈秒**
+
 ## 查不到的
 - Polymarket 永續：2026-11-17 官方文件 docs.polymarket.com 出現 TLS 憑證錯誤，讀不到 funding 歷史端點。

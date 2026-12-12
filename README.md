@@ -15,9 +15,12 @@
 ### Funding
 - [Funding 機制](funding/funding-mechanics.md)：誰付誰、結算頻率、美股永續休市怎麼算
 - [Funding 費率公式](funding/funding-rate-formulas.md)：Binance、Bitget、Hyperliquid、WEEX 的溢價指數、利率、上下限對照
+- [跨所套利數學與報酬清單](funding/arbitrage-math.md)：淨利潤公式、結算週期、報酬要考量的全部項目
+- [費率慣性與進出場窗口](funding/funding-persistence.md)：HL 8 個幣自相關實測、回本時間、進出場規則
 - [各交易所 funding API](funding/exchange-funding-apis.md)：端點、欄位正負號、單位、踩過的坑
 
 ### 實驗紀錄
+- [2026-12 GMX／GRVT MON 累計 funding 對帳](experiments/2026-12-gmx-grvt-mon-check.md)：網站 +178% 是一邊沒倉位時的費率，拿不到
 - [2026-11 VOOI 套利交易台模擬跑](experiments/2026-11-vooi-paper-run.md)：照 VOOI 預估做 3 天，實際淨收益中位數 −$4.70
 
 ### 其他

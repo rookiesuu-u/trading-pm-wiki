@@ -12,5 +12,8 @@
 | 溢價指數（premium index） | 用衝擊買賣價和指數比，合約比現貨貴多少；funding 的主要輸入 | [Funding 公式](funding/funding-rate-formulas.md) |
 | 衝擊買價／賣價（impact bid/ask） | 用固定金額市價成交的平均價，要吃掉一段深度 | [Funding 公式](funding/funding-rate-formulas.md) |
 | HIP-3 | Hyperliquid 上由第三方部署的永續市場，oracle 和標記價格由部署者推送 | [價格](prices/mark-last-index-price.md) |
+| 自相關（費率慣性） | 費率和它 N 小時後的自己有多像；HL 實測相隔 1h 約 0.8、7 天約 0 | [費率慣性](funding/funding-persistence.md) |
+| 回本時間 | 來回成本 ÷ 每小時淨費率差 | [費率慣性](funding/funding-persistence.md) |
+| 池子型平台 | 沒有訂單簿、按多空未平倉量比例分配費率的平台（例：GMX）；一邊沒倉位時費率會失真 | [MON 對帳](experiments/2026-12-gmx-grvt-mon-check.md) |
 | 深度衝擊（depth impact） | 用某個名目下單時，成交均價偏離最佳價的比例 | [VOOI 實驗](experiments/2026-11-vooi-paper-run.md) |
 | 淨年化 | 扣掉手續費、滑價、價格損益後，以占用資金為分母換算的年化 | [VOOI 實驗](experiments/2026-11-vooi-paper-run.md) |
