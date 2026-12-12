@@ -9,6 +9,9 @@
 ### 價格機制
 - [標記價格、最新價格、指數價格](prices/mark-last-index-price.md)：Binance、Bitget、Hyperliquid、WEEX 對照，含美股永續休市規則
 
+### 基礎概念
+- [EMA（指數移動平均）](concepts/ema.md)：時間常數怎麼讀、交易所文件裡的 EMA 參數
+
 ### Funding
 - [Funding 機制](funding/funding-mechanics.md)：誰付誰、結算頻率、美股永續休市怎麼算
 - [各交易所 funding API](funding/exchange-funding-apis.md)：端點、欄位正負號、單位、踩過的坑
