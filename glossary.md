@@ -17,3 +17,8 @@
 | 池子型平台 | 沒有訂單簿、按多空未平倉量比例分配費率的平台（例：GMX）；一邊沒倉位時費率會失真 | [MON 對帳](experiments/2026-12-gmx-grvt-mon-check.md) |
 | 深度衝擊（depth impact） | 用某個名目下單時，成交均價偏離最佳價的比例 | [VOOI 實驗](experiments/2026-11-vooi-paper-run.md) |
 | 淨年化 | 扣掉手續費、滑價、價格損益後，以占用資金為分母換算的年化 | [VOOI 實驗](experiments/2026-11-vooi-paper-run.md) |
+| 初始保證金 | 名目 ÷ 槓桿，開倉時要拿出來的錢 | [保證金與強平價](risk/margin-and-liquidation-price.md) |
+| 維持保證金 | 名目 × 維持保證金率 − 速算扣除額；淨值低於它就強平 | [保證金與強平價](risk/margin-and-liquidation-price.md) |
+| 速算扣除額（maintenance amount／cum／deduction） | 累進分級下，讓維持保證金能用一條公式算的固定扣除數 | [保證金與強平價](risk/margin-and-liquidation-price.md) |
+| 全倉／逐倉（cross／isolated） | 全倉：整個帳戶共用保證金；逐倉：每個倉位只用撥給它的保證金 | [保證金與強平價](risk/margin-and-liquidation-price.md) |
+| 強平價（liquidation price） | 淨值剛好等於維持保證金時的標記價格；介面顯示的是預估 | [保證金與強平價](risk/margin-and-liquidation-price.md) |
