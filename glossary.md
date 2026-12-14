@@ -22,3 +22,6 @@
 | 速算扣除額（maintenance amount／cum／deduction） | 累進分級下，讓維持保證金能用一條公式算的固定扣除數 | [保證金與強平價](risk/margin-and-liquidation-price.md) |
 | 全倉／逐倉（cross／isolated） | 全倉：整個帳戶共用保證金；逐倉：每個倉位只用撥給它的保證金 | [保證金與強平價](risk/margin-and-liquidation-price.md) |
 | 強平價（liquidation price） | 淨值剛好等於維持保證金時的標記價格；介面顯示的是預估 | [保證金與強平價](risk/margin-and-liquidation-price.md) |
+| 公司行動（corporate action） | 拆股、合股、送股、配股、股利等會改變每股定義或價值的事件 | [公司行動](us-stocks/corporate-actions.md) |
+| 調整係數 | 公司行動後倉位數量要乘的比例；均價除以同一個數，名目價值不變 | [公司行動](us-stocks/corporate-actions.md) |
+| TERP（除權後理論價） | 配股後的理論股價 ＝（舊股市值 ＋ 認購金額）÷ 新總股數 | [公司行動](us-stocks/corporate-actions.md) |

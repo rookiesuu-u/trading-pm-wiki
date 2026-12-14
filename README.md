@@ -22,6 +22,9 @@
 ### 風控
 - [保證金與強平價](risk/margin-and-liquidation-price.md)：維持保證金分級、強平價通式（用 Binance 範例驗算）、全倉逐倉差別、12 題自我測驗
 
+### 美股
+- [公司行動：拆股、合股、增發、配股](us-stocks/corporate-actions.md)：哪些事件要調整倉位、Bitget 拆股實際流程、盤前股票股數調整、鏈上代幣的乘數做法
+
 ### 實驗紀錄
 - [2026-12 GMX／GRVT MON 累計 funding 對帳](experiments/2026-12-gmx-grvt-mon-check.md)：網站 +178% 是一邊沒倉位時的費率，拿不到
 - [2026-11 VOOI 套利交易台模擬跑](experiments/2026-11-vooi-paper-run.md)：照 VOOI 預估做 3 天，實際淨收益中位數 −$4.70
