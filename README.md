@@ -22,6 +22,9 @@
 ### 風控
 - [保證金與強平價](risk/margin-and-liquidation-price.md)：維持保證金分級、強平價通式（用 Binance 範例驗算）、全倉逐倉差別、12 題自我測驗
 
+### Case Study
+- [WEEX EVAAUSDT 插針到 18.0840](Case-Study/weex-evaa-price-spike.md)｜怎麼查真實成交、止損與強平，怎麼設計價格保護
+
 ### 美股
 - [公司行動：拆股、合股、增發、配股](us-stocks/corporate-actions.md)：哪些事件要調整倉位、Bitget 拆股實際流程、盤前股票股數調整、鏈上代幣的乘數做法
 
