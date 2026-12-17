@@ -22,10 +22,6 @@
 ### 風控
 - [保證金與強平價](risk/margin-and-liquidation-price.md)：維持保證金分級、強平價通式（用 Binance 範例驗算）、全倉逐倉差別、12 題自我測驗
 
-### 預測市場
-- [預測市場產品經理手冊](prediction-market/)｜五家 CEX、交易機制、做市、結算與風控
-- [Combo 串關競品比較](prediction-market/combo-comparison.md)｜Polymarket、Kalshi 與 Hyperliquid HIP-4 生態的 Totalis
-
 ### Case Study
 - [WEEX EVAAUSDT 插針到 18.0840](Case-Study/weex-evaa-price-spike.md)｜怎麼查真實成交、止損與強平，怎麼設計價格保護
 
